@@ -59,7 +59,7 @@ def export_run(root: Path, run: dict[str, object], records: list[dict[str, objec
     target.mkdir(parents=True, exist_ok=True)
     (target / "report.md").write_text(render_report(run), encoding="utf-8")
     with (target / "findings.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["kind", "name", "status", "affected_count", "evidence"])
+        writer = csv.DictWriter(handle, fieldnames=["kind", "name", "status", "affected_count", "evidence"], lineterminator="\n")
         writer.writeheader()
         for item in run["checks"]:
             if item["status"] != "PASS":
@@ -71,4 +71,3 @@ def export_run(root: Path, run: dict[str, object], records: list[dict[str, objec
         for record in records:
             handle.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n")
     return target
-
