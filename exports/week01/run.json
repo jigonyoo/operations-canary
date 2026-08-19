@@ -1,0 +1,116 @@
+{
+  "run_id": "week01",
+  "comparison_run": null,
+  "metadata": {
+    "run_id": "week01",
+    "observed_at": "2026-07-01T12:00:00Z",
+    "source_updated_at": "2026-07-01T08:00:00Z"
+  },
+  "row_count": 300,
+  "source_equivalence": true,
+  "schema": {
+    "source_type": "json",
+    "raw_fields": [
+      "orderId",
+      "customerCode",
+      "createdAt",
+      "updatedAt",
+      "currency",
+      "total",
+      "lineAmounts",
+      "status"
+    ],
+    "active_aliases": {
+      "order_id": "orderId",
+      "customer_id": "customerCode",
+      "created_at": "createdAt",
+      "updated_at": "updatedAt",
+      "currency": "currency",
+      "total": "total",
+      "line_amounts": "lineAmounts",
+      "status": "status"
+    },
+    "extras": []
+  },
+  "checks": [
+    {
+      "name": "Order total equals its line sum",
+      "kind": "invariant",
+      "expected": "0 mismatched orders",
+      "current": "0 mismatched orders",
+      "previous": null,
+      "status": "PASS",
+      "what_to_review": "Open the listed order IDs and compare total with line_amounts.",
+      "affected_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Required fields are not null",
+      "kind": "not_null",
+      "expected": "0 rows with required nulls",
+      "current": "0 rows with required nulls",
+      "previous": null,
+      "status": "PASS",
+      "what_to_review": "Check the listed rows and the upstream customer identifier mapping.",
+      "affected_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Row count stays inside its history band",
+      "kind": "band",
+      "expected": "baseline building",
+      "current": 300,
+      "previous": null,
+      "status": "PASS",
+      "what_to_review": "Compare the current count with accepted prior runs before accepting a partial feed.",
+      "affected_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Source schema has not changed",
+      "kind": "schema_lock",
+      "expected": "0 schema changes",
+      "current": "0 schema changes",
+      "previous": null,
+      "status": "PASS",
+      "what_to_review": "Review added fields and alias changes before updating mapping.yaml.",
+      "affected_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Source response is fresh",
+      "kind": "freshness",
+      "expected": "≤ 26 hours",
+      "current": "4 hours",
+      "previous": null,
+      "status": "PASS",
+      "what_to_review": "Check source_updated_at and the capture schedule.",
+      "affected_count": 0,
+      "evidence": []
+    }
+  ],
+  "status_counts": {
+    "PASS": 5,
+    "REVIEW": 0,
+    "FAIL": 0
+  },
+  "diff": {
+    "new": [],
+    "removed": [],
+    "changed": [],
+    "schema": [],
+    "counts": {
+      "new": 0,
+      "removed": 0,
+      "changed_rows": 0,
+      "changed_fields": 0,
+      "schema": 0
+    }
+  },
+  "control": {
+    "planted": 0,
+    "caught": 0,
+    "missed": 0,
+    "false_alarms": 0
+  }
+}

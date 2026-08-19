@@ -1,0 +1,3919 @@
+{
+  "metadata": {
+    "run_id": "week01",
+    "observed_at": "2026-07-01T12:00:00Z",
+    "source_updated_at": "2026-07-01T08:00:00Z"
+  },
+  "fields": [
+    "orderId",
+    "customerCode",
+    "createdAt",
+    "updatedAt",
+    "currency",
+    "total",
+    "lineAmounts",
+    "status"
+  ],
+  "records": [
+    {
+      "orderId": "ORD-0001",
+      "customerCode": "CUS-001",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 25.0,
+      "lineAmounts": [
+        16.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0002",
+      "customerCode": "CUS-002",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 27.0,
+      "lineAmounts": [
+        17.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0003",
+      "customerCode": "CUS-003",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 29.0,
+      "lineAmounts": [
+        18.75,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0004",
+      "customerCode": "CUS-004",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 31.0,
+      "lineAmounts": [
+        20.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0005",
+      "customerCode": "CUS-005",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 33.0,
+      "lineAmounts": [
+        21.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0006",
+      "customerCode": "CUS-006",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 35.0,
+      "lineAmounts": [
+        22.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0007",
+      "customerCode": "CUS-007",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 37.0,
+      "lineAmounts": [
+        23.75,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0008",
+      "customerCode": "CUS-008",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 39.0,
+      "lineAmounts": [
+        25.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0009",
+      "customerCode": "CUS-009",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 41.0,
+      "lineAmounts": [
+        26.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0010",
+      "customerCode": "CUS-010",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 43.0,
+      "lineAmounts": [
+        27.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0011",
+      "customerCode": "CUS-011",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        28.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0012",
+      "customerCode": "CUS-012",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 38.75,
+      "lineAmounts": [
+        30.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0013",
+      "customerCode": "CUS-013",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 40.75,
+      "lineAmounts": [
+        31.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0014",
+      "customerCode": "CUS-014",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 42.75,
+      "lineAmounts": [
+        32.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0015",
+      "customerCode": "CUS-015",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 44.75,
+      "lineAmounts": [
+        33.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0016",
+      "customerCode": "CUS-016",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 46.75,
+      "lineAmounts": [
+        35.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0017",
+      "customerCode": "CUS-017",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 48.75,
+      "lineAmounts": [
+        36.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0018",
+      "customerCode": "CUS-018",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 50.75,
+      "lineAmounts": [
+        37.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0019",
+      "customerCode": "CUS-019",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 29.0,
+      "lineAmounts": [
+        15.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0020",
+      "customerCode": "CUS-020",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 31.0,
+      "lineAmounts": [
+        16.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0021",
+      "customerCode": "CUS-021",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 33.0,
+      "lineAmounts": [
+        17.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0022",
+      "customerCode": "CUS-022",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 26.75,
+      "lineAmounts": [
+        18.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0023",
+      "customerCode": "CUS-023",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 28.75,
+      "lineAmounts": [
+        20.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0024",
+      "customerCode": "CUS-024",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 30.75,
+      "lineAmounts": [
+        21.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0025",
+      "customerCode": "CUS-025",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 32.75,
+      "lineAmounts": [
+        22.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0026",
+      "customerCode": "CUS-026",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 34.75,
+      "lineAmounts": [
+        23.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0027",
+      "customerCode": "CUS-027",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        25.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0028",
+      "customerCode": "CUS-028",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 38.75,
+      "lineAmounts": [
+        26.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0029",
+      "customerCode": "CUS-029",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 40.75,
+      "lineAmounts": [
+        27.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0030",
+      "customerCode": "CUS-030",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 42.75,
+      "lineAmounts": [
+        28.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0031",
+      "customerCode": "CUS-031",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 44.75,
+      "lineAmounts": [
+        30.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0032",
+      "customerCode": "CUS-032",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 46.75,
+      "lineAmounts": [
+        31.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0033",
+      "customerCode": "CUS-033",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        32.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0034",
+      "customerCode": "CUS-034",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 42.5,
+      "lineAmounts": [
+        33.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0035",
+      "customerCode": "CUS-035",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 44.5,
+      "lineAmounts": [
+        35.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0036",
+      "customerCode": "CUS-036",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 46.5,
+      "lineAmounts": [
+        36.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0037",
+      "customerCode": "CUS-037",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 48.5,
+      "lineAmounts": [
+        37.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0038",
+      "customerCode": "CUS-038",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 26.75,
+      "lineAmounts": [
+        15.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0039",
+      "customerCode": "CUS-039",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 28.75,
+      "lineAmounts": [
+        16.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0040",
+      "customerCode": "CUS-040",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 30.75,
+      "lineAmounts": [
+        17.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0041",
+      "customerCode": "CUS-041",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 32.75,
+      "lineAmounts": [
+        18.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0042",
+      "customerCode": "CUS-042",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 34.75,
+      "lineAmounts": [
+        20.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0043",
+      "customerCode": "CUS-043",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        21.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0044",
+      "customerCode": "CUS-044",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        22.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0045",
+      "customerCode": "CUS-045",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 32.5,
+      "lineAmounts": [
+        23.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0046",
+      "customerCode": "CUS-046",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 34.5,
+      "lineAmounts": [
+        25.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0047",
+      "customerCode": "CUS-047",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 36.5,
+      "lineAmounts": [
+        26.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0048",
+      "customerCode": "CUS-048",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 38.5,
+      "lineAmounts": [
+        27.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0049",
+      "customerCode": "CUS-049",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        28.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0050",
+      "customerCode": "CUS-050",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 42.5,
+      "lineAmounts": [
+        30.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0051",
+      "customerCode": "CUS-051",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 44.5,
+      "lineAmounts": [
+        31.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0052",
+      "customerCode": "CUS-052",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 46.5,
+      "lineAmounts": [
+        32.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0053",
+      "customerCode": "CUS-053",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 48.5,
+      "lineAmounts": [
+        33.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0054",
+      "customerCode": "CUS-054",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 50.5,
+      "lineAmounts": [
+        35.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0055",
+      "customerCode": "CUS-055",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        36.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0056",
+      "customerCode": "CUS-056",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 46.25,
+      "lineAmounts": [
+        37.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0057",
+      "customerCode": "CUS-057",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 24.5,
+      "lineAmounts": [
+        15.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0058",
+      "customerCode": "CUS-058",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 26.5,
+      "lineAmounts": [
+        16.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0059",
+      "customerCode": "CUS-059",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 28.5,
+      "lineAmounts": [
+        17.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0060",
+      "customerCode": "CUS-060",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        18.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0061",
+      "customerCode": "CUS-061",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 32.5,
+      "lineAmounts": [
+        20.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0062",
+      "customerCode": "CUS-062",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 34.5,
+      "lineAmounts": [
+        21.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0063",
+      "customerCode": "CUS-063",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 36.5,
+      "lineAmounts": [
+        22.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0064",
+      "customerCode": "CUS-064",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 38.5,
+      "lineAmounts": [
+        23.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0065",
+      "customerCode": "CUS-065",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        25.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0066",
+      "customerCode": "CUS-066",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 34.25,
+      "lineAmounts": [
+        26.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0067",
+      "customerCode": "CUS-067",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 36.25,
+      "lineAmounts": [
+        27.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0068",
+      "customerCode": "CUS-068",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 38.25,
+      "lineAmounts": [
+        28.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0069",
+      "customerCode": "CUS-069",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 40.25,
+      "lineAmounts": [
+        30.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0070",
+      "customerCode": "CUS-070",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 42.25,
+      "lineAmounts": [
+        31.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0071",
+      "customerCode": "CUS-071",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        32.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0072",
+      "customerCode": "CUS-072",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 46.25,
+      "lineAmounts": [
+        33.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0073",
+      "customerCode": "CUS-073",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 48.25,
+      "lineAmounts": [
+        35.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0074",
+      "customerCode": "CUS-074",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 50.25,
+      "lineAmounts": [
+        36.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0075",
+      "customerCode": "CUS-075",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 52.25,
+      "lineAmounts": [
+        37.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0076",
+      "customerCode": "CUS-076",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        15.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0077",
+      "customerCode": "CUS-077",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 24.25,
+      "lineAmounts": [
+        16.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0078",
+      "customerCode": "CUS-078",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 26.25,
+      "lineAmounts": [
+        17.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0079",
+      "customerCode": "CUS-079",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 28.25,
+      "lineAmounts": [
+        18.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0080",
+      "customerCode": "CUS-080",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 30.25,
+      "lineAmounts": [
+        20.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0081",
+      "customerCode": "CUS-001",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 32.25,
+      "lineAmounts": [
+        21.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0082",
+      "customerCode": "CUS-002",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 34.25,
+      "lineAmounts": [
+        22.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0083",
+      "customerCode": "CUS-003",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 36.25,
+      "lineAmounts": [
+        23.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0084",
+      "customerCode": "CUS-004",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 38.25,
+      "lineAmounts": [
+        25.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0085",
+      "customerCode": "CUS-005",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 40.25,
+      "lineAmounts": [
+        26.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0086",
+      "customerCode": "CUS-006",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 42.25,
+      "lineAmounts": [
+        27.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0087",
+      "customerCode": "CUS-007",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        28.75,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0088",
+      "customerCode": "CUS-008",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 38.0,
+      "lineAmounts": [
+        30.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0089",
+      "customerCode": "CUS-009",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 40.0,
+      "lineAmounts": [
+        31.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0090",
+      "customerCode": "CUS-010",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 42.0,
+      "lineAmounts": [
+        32.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0091",
+      "customerCode": "CUS-011",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 44.0,
+      "lineAmounts": [
+        33.75,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0092",
+      "customerCode": "CUS-012",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 46.0,
+      "lineAmounts": [
+        35.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0093",
+      "customerCode": "CUS-013",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 48.0,
+      "lineAmounts": [
+        36.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0094",
+      "customerCode": "CUS-014",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 50.0,
+      "lineAmounts": [
+        37.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0095",
+      "customerCode": "CUS-015",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 28.25,
+      "lineAmounts": [
+        15.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0096",
+      "customerCode": "CUS-016",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 30.25,
+      "lineAmounts": [
+        16.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0097",
+      "customerCode": "CUS-017",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 32.25,
+      "lineAmounts": [
+        17.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0098",
+      "customerCode": "CUS-018",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 34.25,
+      "lineAmounts": [
+        18.75,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0099",
+      "customerCode": "CUS-019",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 28.0,
+      "lineAmounts": [
+        20.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0100",
+      "customerCode": "CUS-020",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 30.0,
+      "lineAmounts": [
+        21.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0101",
+      "customerCode": "CUS-021",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 32.0,
+      "lineAmounts": [
+        22.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0102",
+      "customerCode": "CUS-022",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 34.0,
+      "lineAmounts": [
+        23.75,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0103",
+      "customerCode": "CUS-023",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 36.0,
+      "lineAmounts": [
+        25.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0104",
+      "customerCode": "CUS-024",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 38.0,
+      "lineAmounts": [
+        26.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0105",
+      "customerCode": "CUS-025",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 40.0,
+      "lineAmounts": [
+        27.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0106",
+      "customerCode": "CUS-026",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 42.0,
+      "lineAmounts": [
+        28.75,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0107",
+      "customerCode": "CUS-027",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 44.0,
+      "lineAmounts": [
+        30.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0108",
+      "customerCode": "CUS-028",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 46.0,
+      "lineAmounts": [
+        31.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0109",
+      "customerCode": "CUS-029",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 48.0,
+      "lineAmounts": [
+        32.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0110",
+      "customerCode": "CUS-030",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 41.75,
+      "lineAmounts": [
+        33.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0111",
+      "customerCode": "CUS-031",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 43.75,
+      "lineAmounts": [
+        35.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0112",
+      "customerCode": "CUS-032",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 45.75,
+      "lineAmounts": [
+        36.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0113",
+      "customerCode": "CUS-033",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 47.75,
+      "lineAmounts": [
+        37.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0114",
+      "customerCode": "CUS-034",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 26.0,
+      "lineAmounts": [
+        15.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0115",
+      "customerCode": "CUS-035",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 28.0,
+      "lineAmounts": [
+        16.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0116",
+      "customerCode": "CUS-036",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 30.0,
+      "lineAmounts": [
+        17.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0117",
+      "customerCode": "CUS-037",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 32.0,
+      "lineAmounts": [
+        18.75,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0118",
+      "customerCode": "CUS-038",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 34.0,
+      "lineAmounts": [
+        20.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0119",
+      "customerCode": "CUS-039",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 36.0,
+      "lineAmounts": [
+        21.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0120",
+      "customerCode": "CUS-040",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 38.0,
+      "lineAmounts": [
+        22.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0121",
+      "customerCode": "CUS-041",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 31.75,
+      "lineAmounts": [
+        23.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0122",
+      "customerCode": "CUS-042",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 33.75,
+      "lineAmounts": [
+        25.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0123",
+      "customerCode": "CUS-043",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 35.75,
+      "lineAmounts": [
+        26.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0124",
+      "customerCode": "CUS-044",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 37.75,
+      "lineAmounts": [
+        27.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0125",
+      "customerCode": "CUS-045",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 39.75,
+      "lineAmounts": [
+        28.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0126",
+      "customerCode": "CUS-046",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 41.75,
+      "lineAmounts": [
+        30.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0127",
+      "customerCode": "CUS-047",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 43.75,
+      "lineAmounts": [
+        31.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0128",
+      "customerCode": "CUS-048",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 45.75,
+      "lineAmounts": [
+        32.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0129",
+      "customerCode": "CUS-049",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 47.75,
+      "lineAmounts": [
+        33.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0130",
+      "customerCode": "CUS-050",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 49.75,
+      "lineAmounts": [
+        35.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0131",
+      "customerCode": "CUS-051",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 51.75,
+      "lineAmounts": [
+        36.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0132",
+      "customerCode": "CUS-052",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 45.5,
+      "lineAmounts": [
+        37.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0133",
+      "customerCode": "CUS-053",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 23.75,
+      "lineAmounts": [
+        15.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0134",
+      "customerCode": "CUS-054",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 25.75,
+      "lineAmounts": [
+        16.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0135",
+      "customerCode": "CUS-055",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 27.75,
+      "lineAmounts": [
+        17.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0136",
+      "customerCode": "CUS-056",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 29.75,
+      "lineAmounts": [
+        18.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0137",
+      "customerCode": "CUS-057",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 31.75,
+      "lineAmounts": [
+        20.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0138",
+      "customerCode": "CUS-058",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 33.75,
+      "lineAmounts": [
+        21.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0139",
+      "customerCode": "CUS-059",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 35.75,
+      "lineAmounts": [
+        22.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0140",
+      "customerCode": "CUS-060",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 37.75,
+      "lineAmounts": [
+        23.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0141",
+      "customerCode": "CUS-061",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 39.75,
+      "lineAmounts": [
+        25.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0142",
+      "customerCode": "CUS-062",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 41.75,
+      "lineAmounts": [
+        26.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0143",
+      "customerCode": "CUS-063",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 35.5,
+      "lineAmounts": [
+        27.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0144",
+      "customerCode": "CUS-064",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 37.5,
+      "lineAmounts": [
+        28.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0145",
+      "customerCode": "CUS-065",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 39.5,
+      "lineAmounts": [
+        30.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0146",
+      "customerCode": "CUS-066",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 41.5,
+      "lineAmounts": [
+        31.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0147",
+      "customerCode": "CUS-067",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 43.5,
+      "lineAmounts": [
+        32.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0148",
+      "customerCode": "CUS-068",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 45.5,
+      "lineAmounts": [
+        33.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0149",
+      "customerCode": "CUS-069",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 47.5,
+      "lineAmounts": [
+        35.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0150",
+      "customerCode": "CUS-070",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 49.5,
+      "lineAmounts": [
+        36.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0151",
+      "customerCode": "CUS-071",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 51.5,
+      "lineAmounts": [
+        37.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0152",
+      "customerCode": "CUS-072",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 29.75,
+      "lineAmounts": [
+        15.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0153",
+      "customerCode": "CUS-073",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 31.75,
+      "lineAmounts": [
+        16.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0154",
+      "customerCode": "CUS-074",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 25.5,
+      "lineAmounts": [
+        17.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0155",
+      "customerCode": "CUS-075",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 27.5,
+      "lineAmounts": [
+        18.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0156",
+      "customerCode": "CUS-076",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 29.5,
+      "lineAmounts": [
+        20.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0157",
+      "customerCode": "CUS-077",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 31.5,
+      "lineAmounts": [
+        21.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0158",
+      "customerCode": "CUS-078",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 33.5,
+      "lineAmounts": [
+        22.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0159",
+      "customerCode": "CUS-079",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 35.5,
+      "lineAmounts": [
+        23.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0160",
+      "customerCode": "CUS-080",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 37.5,
+      "lineAmounts": [
+        25.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0161",
+      "customerCode": "CUS-001",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 39.5,
+      "lineAmounts": [
+        26.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0162",
+      "customerCode": "CUS-002",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 41.5,
+      "lineAmounts": [
+        27.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0163",
+      "customerCode": "CUS-003",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 43.5,
+      "lineAmounts": [
+        28.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0164",
+      "customerCode": "CUS-004",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 45.5,
+      "lineAmounts": [
+        30.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0165",
+      "customerCode": "CUS-005",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 39.25,
+      "lineAmounts": [
+        31.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0166",
+      "customerCode": "CUS-006",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 41.25,
+      "lineAmounts": [
+        32.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0167",
+      "customerCode": "CUS-007",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 43.25,
+      "lineAmounts": [
+        33.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0168",
+      "customerCode": "CUS-008",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 45.25,
+      "lineAmounts": [
+        35.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0169",
+      "customerCode": "CUS-009",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 47.25,
+      "lineAmounts": [
+        36.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0170",
+      "customerCode": "CUS-010",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 49.25,
+      "lineAmounts": [
+        37.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0171",
+      "customerCode": "CUS-011",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 27.5,
+      "lineAmounts": [
+        15.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0172",
+      "customerCode": "CUS-012",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 29.5,
+      "lineAmounts": [
+        16.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0173",
+      "customerCode": "CUS-013",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 31.5,
+      "lineAmounts": [
+        17.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0174",
+      "customerCode": "CUS-014",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 33.5,
+      "lineAmounts": [
+        18.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0175",
+      "customerCode": "CUS-015",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 35.5,
+      "lineAmounts": [
+        20.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0176",
+      "customerCode": "CUS-016",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 29.25,
+      "lineAmounts": [
+        21.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0177",
+      "customerCode": "CUS-017",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 31.25,
+      "lineAmounts": [
+        22.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0178",
+      "customerCode": "CUS-018",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 33.25,
+      "lineAmounts": [
+        23.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0179",
+      "customerCode": "CUS-019",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 35.25,
+      "lineAmounts": [
+        25.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0180",
+      "customerCode": "CUS-020",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 37.25,
+      "lineAmounts": [
+        26.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0181",
+      "customerCode": "CUS-021",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 39.25,
+      "lineAmounts": [
+        27.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0182",
+      "customerCode": "CUS-022",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 41.25,
+      "lineAmounts": [
+        28.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0183",
+      "customerCode": "CUS-023",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 43.25,
+      "lineAmounts": [
+        30.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0184",
+      "customerCode": "CUS-024",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 45.25,
+      "lineAmounts": [
+        31.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0185",
+      "customerCode": "CUS-025",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 47.25,
+      "lineAmounts": [
+        32.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0186",
+      "customerCode": "CUS-026",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 49.25,
+      "lineAmounts": [
+        33.75,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0187",
+      "customerCode": "CUS-027",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 43.0,
+      "lineAmounts": [
+        35.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0188",
+      "customerCode": "CUS-028",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 45.0,
+      "lineAmounts": [
+        36.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0189",
+      "customerCode": "CUS-029",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 47.0,
+      "lineAmounts": [
+        37.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0190",
+      "customerCode": "CUS-030",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 25.25,
+      "lineAmounts": [
+        15.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0191",
+      "customerCode": "CUS-031",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 27.25,
+      "lineAmounts": [
+        16.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0192",
+      "customerCode": "CUS-032",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 29.25,
+      "lineAmounts": [
+        17.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0193",
+      "customerCode": "CUS-033",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 31.25,
+      "lineAmounts": [
+        18.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0194",
+      "customerCode": "CUS-034",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 33.25,
+      "lineAmounts": [
+        20.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0195",
+      "customerCode": "CUS-035",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 35.25,
+      "lineAmounts": [
+        21.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0196",
+      "customerCode": "CUS-036",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 37.25,
+      "lineAmounts": [
+        22.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0197",
+      "customerCode": "CUS-037",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 39.25,
+      "lineAmounts": [
+        23.75,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0198",
+      "customerCode": "CUS-038",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 33.0,
+      "lineAmounts": [
+        25.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0199",
+      "customerCode": "CUS-039",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 35.0,
+      "lineAmounts": [
+        26.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0200",
+      "customerCode": "CUS-040",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 37.0,
+      "lineAmounts": [
+        27.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0201",
+      "customerCode": "CUS-041",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 39.0,
+      "lineAmounts": [
+        28.75,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0202",
+      "customerCode": "CUS-042",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 41.0,
+      "lineAmounts": [
+        30.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0203",
+      "customerCode": "CUS-043",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 43.0,
+      "lineAmounts": [
+        31.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0204",
+      "customerCode": "CUS-044",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 45.0,
+      "lineAmounts": [
+        32.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0205",
+      "customerCode": "CUS-045",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 47.0,
+      "lineAmounts": [
+        33.75,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0206",
+      "customerCode": "CUS-046",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 49.0,
+      "lineAmounts": [
+        35.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0207",
+      "customerCode": "CUS-047",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 51.0,
+      "lineAmounts": [
+        36.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0208",
+      "customerCode": "CUS-048",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 53.0,
+      "lineAmounts": [
+        37.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0209",
+      "customerCode": "CUS-049",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 23.0,
+      "lineAmounts": [
+        15.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0210",
+      "customerCode": "CUS-050",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 25.0,
+      "lineAmounts": [
+        16.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0211",
+      "customerCode": "CUS-051",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 27.0,
+      "lineAmounts": [
+        17.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0212",
+      "customerCode": "CUS-052",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 29.0,
+      "lineAmounts": [
+        18.75,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0213",
+      "customerCode": "CUS-053",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 31.0,
+      "lineAmounts": [
+        20.0,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0214",
+      "customerCode": "CUS-054",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 33.0,
+      "lineAmounts": [
+        21.25,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0215",
+      "customerCode": "CUS-055",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 35.0,
+      "lineAmounts": [
+        22.5,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0216",
+      "customerCode": "CUS-056",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 37.0,
+      "lineAmounts": [
+        23.75,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0217",
+      "customerCode": "CUS-057",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 39.0,
+      "lineAmounts": [
+        25.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0218",
+      "customerCode": "CUS-058",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 41.0,
+      "lineAmounts": [
+        26.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0219",
+      "customerCode": "CUS-059",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 43.0,
+      "lineAmounts": [
+        27.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0220",
+      "customerCode": "CUS-060",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        28.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0221",
+      "customerCode": "CUS-061",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 38.75,
+      "lineAmounts": [
+        30.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0222",
+      "customerCode": "CUS-062",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 40.75,
+      "lineAmounts": [
+        31.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0223",
+      "customerCode": "CUS-063",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 42.75,
+      "lineAmounts": [
+        32.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0224",
+      "customerCode": "CUS-064",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 44.75,
+      "lineAmounts": [
+        33.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0225",
+      "customerCode": "CUS-065",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 46.75,
+      "lineAmounts": [
+        35.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0226",
+      "customerCode": "CUS-066",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 48.75,
+      "lineAmounts": [
+        36.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0227",
+      "customerCode": "CUS-067",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 50.75,
+      "lineAmounts": [
+        37.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0228",
+      "customerCode": "CUS-068",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 29.0,
+      "lineAmounts": [
+        15.0,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0229",
+      "customerCode": "CUS-069",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 31.0,
+      "lineAmounts": [
+        16.25,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0230",
+      "customerCode": "CUS-070",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 33.0,
+      "lineAmounts": [
+        17.5,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0231",
+      "customerCode": "CUS-071",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 26.75,
+      "lineAmounts": [
+        18.75,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0232",
+      "customerCode": "CUS-072",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 28.75,
+      "lineAmounts": [
+        20.0,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0233",
+      "customerCode": "CUS-073",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 30.75,
+      "lineAmounts": [
+        21.25,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0234",
+      "customerCode": "CUS-074",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 32.75,
+      "lineAmounts": [
+        22.5,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0235",
+      "customerCode": "CUS-075",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 34.75,
+      "lineAmounts": [
+        23.75,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0236",
+      "customerCode": "CUS-076",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        25.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0237",
+      "customerCode": "CUS-077",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 38.75,
+      "lineAmounts": [
+        26.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0238",
+      "customerCode": "CUS-078",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 40.75,
+      "lineAmounts": [
+        27.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0239",
+      "customerCode": "CUS-079",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 42.75,
+      "lineAmounts": [
+        28.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0240",
+      "customerCode": "CUS-080",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 44.75,
+      "lineAmounts": [
+        30.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0241",
+      "customerCode": "CUS-001",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 46.75,
+      "lineAmounts": [
+        31.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0242",
+      "customerCode": "CUS-002",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        32.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0243",
+      "customerCode": "CUS-003",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 42.5,
+      "lineAmounts": [
+        33.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0244",
+      "customerCode": "CUS-004",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 44.5,
+      "lineAmounts": [
+        35.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0245",
+      "customerCode": "CUS-005",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 46.5,
+      "lineAmounts": [
+        36.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0246",
+      "customerCode": "CUS-006",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 48.5,
+      "lineAmounts": [
+        37.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0247",
+      "customerCode": "CUS-007",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 26.75,
+      "lineAmounts": [
+        15.0,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0248",
+      "customerCode": "CUS-008",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 28.75,
+      "lineAmounts": [
+        16.25,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0249",
+      "customerCode": "CUS-009",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 30.75,
+      "lineAmounts": [
+        17.5,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0250",
+      "customerCode": "CUS-010",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 32.75,
+      "lineAmounts": [
+        18.75,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0251",
+      "customerCode": "CUS-011",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 34.75,
+      "lineAmounts": [
+        20.0,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0252",
+      "customerCode": "CUS-012",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 36.75,
+      "lineAmounts": [
+        21.25,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0253",
+      "customerCode": "CUS-013",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        22.5,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0254",
+      "customerCode": "CUS-014",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 32.5,
+      "lineAmounts": [
+        23.75,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0255",
+      "customerCode": "CUS-015",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 34.5,
+      "lineAmounts": [
+        25.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0256",
+      "customerCode": "CUS-016",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 36.5,
+      "lineAmounts": [
+        26.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0257",
+      "customerCode": "CUS-017",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 38.5,
+      "lineAmounts": [
+        27.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0258",
+      "customerCode": "CUS-018",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        28.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0259",
+      "customerCode": "CUS-019",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 42.5,
+      "lineAmounts": [
+        30.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0260",
+      "customerCode": "CUS-020",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 44.5,
+      "lineAmounts": [
+        31.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0261",
+      "customerCode": "CUS-021",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 46.5,
+      "lineAmounts": [
+        32.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0262",
+      "customerCode": "CUS-022",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 48.5,
+      "lineAmounts": [
+        33.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0263",
+      "customerCode": "CUS-023",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 50.5,
+      "lineAmounts": [
+        35.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0264",
+      "customerCode": "CUS-024",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        36.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0265",
+      "customerCode": "CUS-025",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 46.25,
+      "lineAmounts": [
+        37.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0266",
+      "customerCode": "CUS-026",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 24.5,
+      "lineAmounts": [
+        15.0,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0267",
+      "customerCode": "CUS-027",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 26.5,
+      "lineAmounts": [
+        16.25,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0268",
+      "customerCode": "CUS-028",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 28.5,
+      "lineAmounts": [
+        17.5,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0269",
+      "customerCode": "CUS-029",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        18.75,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0270",
+      "customerCode": "CUS-030",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 32.5,
+      "lineAmounts": [
+        20.0,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0271",
+      "customerCode": "CUS-031",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 34.5,
+      "lineAmounts": [
+        21.25,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0272",
+      "customerCode": "CUS-032",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 36.5,
+      "lineAmounts": [
+        22.5,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0273",
+      "customerCode": "CUS-033",
+      "createdAt": "2026-06-21T09:00:00Z",
+      "updatedAt": "2026-06-21T10:00:00Z",
+      "currency": "USD",
+      "total": 38.5,
+      "lineAmounts": [
+        23.75,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0274",
+      "customerCode": "CUS-034",
+      "createdAt": "2026-06-22T09:00:00Z",
+      "updatedAt": "2026-06-22T10:00:00Z",
+      "currency": "USD",
+      "total": 40.5,
+      "lineAmounts": [
+        25.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0275",
+      "customerCode": "CUS-035",
+      "createdAt": "2026-06-23T09:00:00Z",
+      "updatedAt": "2026-06-23T10:00:00Z",
+      "currency": "USD",
+      "total": 34.25,
+      "lineAmounts": [
+        26.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0276",
+      "customerCode": "CUS-036",
+      "createdAt": "2026-06-24T09:00:00Z",
+      "updatedAt": "2026-06-24T10:00:00Z",
+      "currency": "USD",
+      "total": 36.25,
+      "lineAmounts": [
+        27.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0277",
+      "customerCode": "CUS-037",
+      "createdAt": "2026-06-25T09:00:00Z",
+      "updatedAt": "2026-06-25T10:00:00Z",
+      "currency": "USD",
+      "total": 38.25,
+      "lineAmounts": [
+        28.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0278",
+      "customerCode": "CUS-038",
+      "createdAt": "2026-06-26T09:00:00Z",
+      "updatedAt": "2026-06-26T10:00:00Z",
+      "currency": "USD",
+      "total": 40.25,
+      "lineAmounts": [
+        30.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0279",
+      "customerCode": "CUS-039",
+      "createdAt": "2026-06-27T09:00:00Z",
+      "updatedAt": "2026-06-27T10:00:00Z",
+      "currency": "USD",
+      "total": 42.25,
+      "lineAmounts": [
+        31.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0280",
+      "customerCode": "CUS-040",
+      "createdAt": "2026-06-28T09:00:00Z",
+      "updatedAt": "2026-06-28T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        32.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0281",
+      "customerCode": "CUS-041",
+      "createdAt": "2026-06-01T09:00:00Z",
+      "updatedAt": "2026-06-01T10:00:00Z",
+      "currency": "USD",
+      "total": 46.25,
+      "lineAmounts": [
+        33.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0282",
+      "customerCode": "CUS-042",
+      "createdAt": "2026-06-02T09:00:00Z",
+      "updatedAt": "2026-06-02T10:00:00Z",
+      "currency": "USD",
+      "total": 48.25,
+      "lineAmounts": [
+        35.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0283",
+      "customerCode": "CUS-043",
+      "createdAt": "2026-06-03T09:00:00Z",
+      "updatedAt": "2026-06-03T10:00:00Z",
+      "currency": "USD",
+      "total": 50.25,
+      "lineAmounts": [
+        36.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0284",
+      "customerCode": "CUS-044",
+      "createdAt": "2026-06-04T09:00:00Z",
+      "updatedAt": "2026-06-04T10:00:00Z",
+      "currency": "USD",
+      "total": 52.25,
+      "lineAmounts": [
+        37.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0285",
+      "customerCode": "CUS-045",
+      "createdAt": "2026-06-05T09:00:00Z",
+      "updatedAt": "2026-06-05T10:00:00Z",
+      "currency": "USD",
+      "total": 30.5,
+      "lineAmounts": [
+        15.0,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0286",
+      "customerCode": "CUS-046",
+      "createdAt": "2026-06-06T09:00:00Z",
+      "updatedAt": "2026-06-06T10:00:00Z",
+      "currency": "USD",
+      "total": 24.25,
+      "lineAmounts": [
+        16.25,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0287",
+      "customerCode": "CUS-047",
+      "createdAt": "2026-06-07T09:00:00Z",
+      "updatedAt": "2026-06-07T10:00:00Z",
+      "currency": "USD",
+      "total": 26.25,
+      "lineAmounts": [
+        17.5,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0288",
+      "customerCode": "CUS-048",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T10:00:00Z",
+      "currency": "USD",
+      "total": 28.25,
+      "lineAmounts": [
+        18.75,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0289",
+      "customerCode": "CUS-049",
+      "createdAt": "2026-06-09T09:00:00Z",
+      "updatedAt": "2026-06-09T10:00:00Z",
+      "currency": "USD",
+      "total": 30.25,
+      "lineAmounts": [
+        20.0,
+        10.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0290",
+      "customerCode": "CUS-050",
+      "createdAt": "2026-06-10T09:00:00Z",
+      "updatedAt": "2026-06-10T10:00:00Z",
+      "currency": "USD",
+      "total": 32.25,
+      "lineAmounts": [
+        21.25,
+        11.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0291",
+      "customerCode": "CUS-051",
+      "createdAt": "2026-06-11T09:00:00Z",
+      "updatedAt": "2026-06-11T10:00:00Z",
+      "currency": "USD",
+      "total": 34.25,
+      "lineAmounts": [
+        22.5,
+        11.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0292",
+      "customerCode": "CUS-052",
+      "createdAt": "2026-06-12T09:00:00Z",
+      "updatedAt": "2026-06-12T10:00:00Z",
+      "currency": "USD",
+      "total": 36.25,
+      "lineAmounts": [
+        23.75,
+        12.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0293",
+      "customerCode": "CUS-053",
+      "createdAt": "2026-06-13T09:00:00Z",
+      "updatedAt": "2026-06-13T10:00:00Z",
+      "currency": "USD",
+      "total": 38.25,
+      "lineAmounts": [
+        25.0,
+        13.25
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0294",
+      "customerCode": "CUS-054",
+      "createdAt": "2026-06-14T09:00:00Z",
+      "updatedAt": "2026-06-14T10:00:00Z",
+      "currency": "USD",
+      "total": 40.25,
+      "lineAmounts": [
+        26.25,
+        14.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0295",
+      "customerCode": "CUS-055",
+      "createdAt": "2026-06-15T09:00:00Z",
+      "updatedAt": "2026-06-15T10:00:00Z",
+      "currency": "USD",
+      "total": 42.25,
+      "lineAmounts": [
+        27.5,
+        14.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0296",
+      "customerCode": "CUS-056",
+      "createdAt": "2026-06-16T09:00:00Z",
+      "updatedAt": "2026-06-16T10:00:00Z",
+      "currency": "USD",
+      "total": 44.25,
+      "lineAmounts": [
+        28.75,
+        15.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0297",
+      "customerCode": "CUS-057",
+      "createdAt": "2026-06-17T09:00:00Z",
+      "updatedAt": "2026-06-17T10:00:00Z",
+      "currency": "USD",
+      "total": 38.0,
+      "lineAmounts": [
+        30.0,
+        8.0
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0298",
+      "customerCode": "CUS-058",
+      "createdAt": "2026-06-18T09:00:00Z",
+      "updatedAt": "2026-06-18T10:00:00Z",
+      "currency": "USD",
+      "total": 40.0,
+      "lineAmounts": [
+        31.25,
+        8.75
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0299",
+      "customerCode": "CUS-059",
+      "createdAt": "2026-06-19T09:00:00Z",
+      "updatedAt": "2026-06-19T10:00:00Z",
+      "currency": "USD",
+      "total": 42.0,
+      "lineAmounts": [
+        32.5,
+        9.5
+      ],
+      "status": "confirmed"
+    },
+    {
+      "orderId": "ORD-0300",
+      "customerCode": "CUS-060",
+      "createdAt": "2026-06-20T09:00:00Z",
+      "updatedAt": "2026-06-20T10:00:00Z",
+      "currency": "USD",
+      "total": 44.0,
+      "lineAmounts": [
+        33.75,
+        10.25
+      ],
+      "status": "confirmed"
+    }
+  ]
+}

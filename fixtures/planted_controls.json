@@ -1,0 +1,16 @@
+{
+  "synthetic_only": true,
+  "week04": {
+    "planted_kinds": [
+      "band",
+      "freshness",
+      "invariant",
+      "not_null",
+      "schema_lock"
+    ],
+    "expected_counts": {
+      "invariant_rows": 7,
+      "not_null_rows": 3
+    }
+  }
+}

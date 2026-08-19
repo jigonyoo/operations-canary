@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Order total equals its line sum",
+    "kind": "invariant",
+    "expr": "sum(lines.amount) == order.total",
+    "what_to_review": "Open the listed order IDs and compare total with line_amounts."
+  },
+  {
+    "name": "Required fields are not null",
+    "kind": "not_null",
+    "fields": ["order_id", "customer_id", "created_at"],
+    "what_to_review": "Check the listed rows and the upstream customer identifier mapping."
+  },
+  {
+    "name": "Row count stays inside its history band",
+    "kind": "band",
+    "metric": "row_count",
+    "window": 4,
+    "what_to_review": "Compare the current count with accepted prior runs before accepting a partial feed."
+  },
+  {
+    "name": "Source schema has not changed",
+    "kind": "schema_lock",
+    "what_to_review": "Review added fields and alias changes before updating mapping.yaml."
+  },
+  {
+    "name": "Source response is fresh",
+    "kind": "freshness",
+    "max_age_hours": 26,
+    "what_to_review": "Check source_updated_at and the capture schedule."
+  }
+]
+

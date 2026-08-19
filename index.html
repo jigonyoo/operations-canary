@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Operations Canary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">OPERATIONS CANARY · SYNTHETIC REPLAY</p>
+      <h1>See what changed before the next handoff.</h1>
+      <p class="lede">A four-week, offline replay of collection, normalization, checks, diff, file-only alerts, and portable evidence.</p>
+      <p class="boundary">No live site, network call, credential, or alert transmission is used.</p>
+      <label class="run-picker">Report week<select id="run-select" aria-label="Report week"></select></label>
+    </header>
+
+    <section class="panel summary-panel">
+      <p class="step">01 / RUN VERDICT</p>
+      <h2 id="summary-line">Loading committed evidence…</h2>
+      <p id="comparison"></p>
+      <div class="score-grid">
+        <div><span>Rows</span><strong id="row-count">—</strong></div>
+        <div><span>New</span><strong id="new-count">—</strong></div>
+        <div><span>Removed</span><strong id="removed-count">—</strong></div>
+        <div><span>Changed rows</span><strong id="changed-count">—</strong></div>
+        <div><span>Schema changes</span><strong id="schema-count">—</strong></div>
+      </div>
+      <p id="control" class="control"></p>
+    </section>
+
+    <section class="panel">
+      <p class="step">02 / CHANGED FIRST</p>
+      <h2>What needs review</h2>
+      <div id="diff-list" class="diff-list"></div>
+    </section>
+
+    <section class="panel">
+      <p class="step">03 / DECLARED CHECKS</p>
+      <h2>Expected, current, previous, decision</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Name</th><th>Expected</th><th>This run</th><th>Previous</th><th>Verdict</th><th>What to look at</th></tr></thead>
+        <tbody id="checks-body"></tbody>
+      </table></div>
+    </section>
+
+    <section class="panel limits">
+      <p class="step">04 / BOUNDARIES</p>
+      <h2>What this canary does not see / 이 감시가 보지 않는 것</h2>
+      <ul>
+        <li>A source that disappears before a snapshot is saved.</li>
+        <li>A value whose format is valid but whose business meaning is wrong.</li>
+        <li>Fields not declared in the mapping or checks.</li>
+        <li>A snapshot that was already corrupted before replay.</li>
+        <li>Live permissions, scheduler health, or network behavior.</li>
+      </ul>
+      <p>Green means only that these checks passed on this saved input. The page creates evidence for a person; it does not accept an operation.</p>
+    </section>
+  </main>
+  <script src="viewer-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,53 @@
+{
+  "canonical_order": ["order_id", "customer_id", "created_at", "updated_at", "currency", "total", "line_amounts", "status"],
+  "types": {
+    "order_id": "string",
+    "customer_id": "nullable_string",
+    "created_at": "datetime",
+    "updated_at": "datetime",
+    "currency": "string",
+    "total": "float",
+    "line_amounts": "float_list",
+    "status": "string"
+  },
+  "defaults": {"status": "unknown"},
+  "formats": {
+    "html": {
+      "fields": {
+        "order_id": ["order_id"],
+        "customer_id": ["customer_code", "customer_ref"],
+        "created_at": ["created_at"],
+        "updated_at": ["updated_at"],
+        "currency": ["currency"],
+        "total": ["total"],
+        "line_amounts": ["line_amounts"],
+        "status": ["status"]
+      }
+    },
+    "csv": {
+      "fields": {
+        "order_id": ["Order ID"],
+        "customer_id": ["Customer Code", "Customer Ref"],
+        "created_at": ["Created At"],
+        "updated_at": ["Updated At"],
+        "currency": ["Currency"],
+        "total": ["Total"],
+        "line_amounts": ["Line Amounts"],
+        "status": ["Status"]
+      }
+    },
+    "json": {
+      "fields": {
+        "order_id": ["orderId"],
+        "customer_id": ["customerCode", "customerRef"],
+        "created_at": ["createdAt"],
+        "updated_at": ["updatedAt"],
+        "currency": ["currency"],
+        "total": ["total"],
+        "line_amounts": ["lineAmounts"],
+        "status": ["status"]
+      }
+    }
+  }
+}
+

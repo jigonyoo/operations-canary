@@ -1,0 +1,32 @@
+{
+  "run_id": "week04",
+  "sent": false,
+  "destination": "⚠️미설정 — 지곤님 확인 필요",
+  "telegram": {
+    "chat_id": "⚠️미설정 — 지곤님 확인 필요",
+    "text": "week04: 5 failed checks; diff={'new': 0, 'removed': 135, 'changed_rows': 10, 'changed_fields': 10, 'schema': 2}",
+    "parse_mode": "HTML"
+  },
+  "webhook": {
+    "url": "⚠️미설정 — 지곤님 확인 필요",
+    "method": "POST",
+    "json": {
+      "event": "operations_canary",
+      "run_id": "week04",
+      "failed_checks": [
+        "Order total equals its line sum",
+        "Required fields are not null",
+        "Row count stays inside its history band",
+        "Source schema has not changed",
+        "Source response is fresh"
+      ],
+      "diff": {
+        "new": 0,
+        "removed": 135,
+        "changed_rows": 10,
+        "changed_fields": 10,
+        "schema": 2
+      }
+    }
+  }
+}
